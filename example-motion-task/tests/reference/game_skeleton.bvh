@@ -1,0 +1,148 @@
+HIERARCHY
+ROOT pelvis
+{
+	OFFSET 0.000000 0.000000 0.000000
+	CHANNELS 6 Xposition Yposition Zposition Xrotation Yrotation Zrotation
+	JOINT thigh_l
+	{
+		OFFSET 10.200000 -7.100000 0.100000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT calf_l
+		{
+			OFFSET 0.000000 -47.300000 0.400000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT foot_l
+			{
+				OFFSET 0.000000 -45.200000 -1.800000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT ball_l
+				{
+					OFFSET 0.000000 -7.600000 14.900000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 6.400000
+					}
+				}
+			}
+		}
+	}
+	JOINT thigh_r
+	{
+		OFFSET -10.200000 -7.100000 0.100000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT calf_r
+		{
+			OFFSET 0.000000 -47.300000 0.400000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT foot_r
+			{
+				OFFSET 0.000000 -45.200000 -1.800000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT ball_r
+				{
+					OFFSET 0.000000 -7.600000 14.900000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 6.400000
+					}
+				}
+			}
+		}
+	}
+	JOINT spine_01
+	{
+		OFFSET 0.000000 10.800000 -1.000000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT spine_02
+		{
+			OFFSET 0.000000 24.100000 1.200000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT clavicle_l
+			{
+				OFFSET 3.600000 12.700000 -0.800000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT upperarm_l
+				{
+					OFFSET 15.100000 0.000000 0.000000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					JOINT lowerarm_l
+					{
+						OFFSET 30.600000 0.000000 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						JOINT hand_l
+						{
+							OFFSET 27.800000 0.000000 0.000000
+							CHANNELS 3 Xrotation Yrotation Zrotation
+							End Site
+							{
+								OFFSET 19.900000 0.000000 0.000000
+							}
+						}
+					}
+					JOINT upperarm_twist_01_l
+					{
+						OFFSET 15.300000 0.000000 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						End Site
+						{
+							OFFSET 4.000000 0.000000 0.000000
+						}
+					}
+				}
+			}
+			JOINT clavicle_r
+			{
+				OFFSET -3.600000 12.700000 -0.800000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT upperarm_r
+				{
+					OFFSET -15.100000 0.000000 0.000000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					JOINT lowerarm_r
+					{
+						OFFSET -30.600000 0.000000 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						JOINT hand_r
+						{
+							OFFSET -27.800000 0.000000 0.000000
+							CHANNELS 3 Xrotation Yrotation Zrotation
+							End Site
+							{
+								OFFSET -19.900000 0.000000 0.000000
+							}
+						}
+					}
+					JOINT upperarm_twist_01_r
+					{
+						OFFSET -15.300000 0.000000 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						End Site
+						{
+							OFFSET -4.000000 0.000000 0.000000
+						}
+					}
+				}
+			}
+			JOINT neck_01
+			{
+				OFFSET 0.000000 16.300000 -1.500000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT head
+				{
+					OFFSET 0.000000 10.900000 1.600000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 19.400000 0.000000
+					}
+				}
+			}
+		}
+	}
+}
+MOTION
+Frames: 1
+Frame Time: 0.0416667
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000

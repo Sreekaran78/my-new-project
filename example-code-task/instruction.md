@@ -1,0 +1,5 @@
+The "Frame all" command (the F key) in our three.js asset viewer is meant to fit the camera to whatever is on screen, but users report that it crops models, leaves them off centre or tiny, and lets the near and far planes cut through them. The viewer's source is in `/home/agent/data/viewer/`, and `SPEC.md` there says exactly what framing must do. Fix `frameObjects()` in `src/frameObjects.js` so that it meets the spec in full.
+
+Save the fixed module as `/home/agent/output/frameObjects.js`: an ES module, like the original, that exports `frameObjects` by name, with the same arguments. It will be run on its own with Node.js and three.js 0.187.0, so it can import `three` but no other file of yours. It will be called on scenes you haven't seen, and the camera it leaves in each is checked against every rule in `SPEC.md`.
+
+`/home/agent/data/` is read-only, so copy the viewer to work on it. Its tests are in `test/`, and in your copy `npm test` runs them, with three.js already installed. There's no internet access.

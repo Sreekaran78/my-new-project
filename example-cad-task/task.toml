@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "example/angle-bracket-family"
+version = "1.0.0"
+description = "Format example: build a family of formed angle brackets from a design standard and a family table, and deliver each size as an exact B-rep solid in a STEP file."
+authors = [] # Leave blank — do not include your name or contact info.
+keywords = ["cad", "parametric-modeling", "b-rep", "design-intent", "example"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 14400.0 # 4 hours. check.sh requires at least 14400.
+user = "agent"
+network_mode = "no-network" # Keeps the model offline even when a run allows hosts for agent setup.
+
+[environment]
+# No internet: install every CAD tool in environment/Dockerfile, and put drawings, models,
+# standards and other input files in environment/data/.
+network_mode = "no-network"
+# The CAD libraries are large downloads, and the portal builds the image afresh for each run, with
+# no cache, so leave room.
+build_timeout_sec = 1200.0
+os = "linux"
+# Set CPU, memory and disk (storage_mb) to what your workflow needs. Most CAD kernel operations
+# run on one core; big assemblies, meshing or simulation may need more of each.
+cpus = 2
+memory_mb = 4096

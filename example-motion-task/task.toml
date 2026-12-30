@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "example/retarget-walk"
+version = "1.0.0"
+description = "Format example: retarget a motion-capture walk onto a game character's skeleton to a studio's retargeting rules, graded by forward kinematics on every joint at every frame."
+authors = [] # Leave blank — do not include your name or contact info.
+keywords = ["3d", "motion", "animation", "retargeting", "bvh", "example"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 14400.0 # 4 hours. check.sh requires at least 14400.
+user = "agent"
+network_mode = "no-network" # Keeps the model offline even when a run allows hosts for agent setup.
+
+[environment]
+# No internet: install every tool in environment/Dockerfile, and put clips, skeletons, specs and
+# other input files in environment/data/.
+network_mode = "no-network"
+build_timeout_sec = 1200.0
+os = "linux"
+# Set CPU, memory and disk (storage_mb) to what your workflow needs. The reference retarget and
+# the grader each take well under a second on one CPU.
+cpus = 2
+memory_mb = 4096

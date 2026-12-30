@@ -1,0 +1,4 @@
+part_number,leg_a_mm,leg_b_mm,width_mm,thickness_mm,bolt
+BRK-101,40,50,40,3,M5
+BRK-102,60,45,90,4,M6
+BRK-103,70,80,150,5,M8

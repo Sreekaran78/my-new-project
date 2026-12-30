@@ -1,0 +1,30 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "example/print-ready-stl"
+version = "1.0.0"
+description = "Format example: repair a supplier's broken STL of a channel bracket to a print-ready mesh standard, graded by checking the OBJ it writes against every rule of the standard and against the bracket's exact volume and surface area."
+authors = [] # Leave blank — do not include your name or contact info.
+keywords = ["3d", "mesh", "mesh-repair", "stl", "example"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 14400.0 # 4 hours. check.sh requires at least 14400.
+user = "agent"
+network_mode = "no-network" # Keeps the model offline even when a run allows hosts for agent setup.
+
+[environment]
+# No internet: install every mesh tool in environment/Dockerfile, and put meshes, scans,
+# textures, specs and other input files in environment/data/.
+network_mode = "no-network"
+build_timeout_sec = 1200.0
+os = "linux"
+# Set CPU, memory and disk (storage_mb) to what your workflow needs. This mesh has 53 facets, and
+# repairing or grading it takes well under a second; big scans, remeshing or simulation may need
+# more of each.
+cpus = 2
+memory_mb = 4096

@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "example/frame-all"
+version = "1.0.0"
+description = "Format example: fix the \"frame all\" camera command of a three.js asset viewer to its spec, graded by running the module on hidden scenes and checking the camera it leaves against every rule in the spec."
+authors = [] # Leave blank — do not include your name or contact info.
+keywords = ["3d", "graphics", "threejs", "javascript", "camera", "example"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 14400.0 # 4 hours. check.sh requires at least 14400.
+user = "agent"
+network_mode = "no-network" # Keeps the model offline even when a run allows hosts for agent setup.
+
+[environment]
+# No internet: install every tool in environment/Dockerfile, and put models, textures, specs and
+# other input files in environment/data/.
+network_mode = "no-network"
+build_timeout_sec = 1200.0
+os = "linux"
+# Set CPU, memory and disk (storage_mb) to what your workflow needs. The viewer's tests and the
+# hidden scenes each run in about a second.
+cpus = 2
+memory_mb = 4096

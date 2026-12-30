@@ -1,0 +1,11 @@
+jobs/
+.DS_Store
+__pycache__/
+materials/
+# Task data can be up to 20 GB and is uploaded through the portal, not kept in git. The examples' small inputs are tracked on purpose.
+*/environment/data/*
+!*/environment/data/.gitkeep
+!example-cad-task/environment/data/**
+!example-code-task/environment/data/**
+!example-mesh-task/environment/data/**
+!example-motion-task/environment/data/**

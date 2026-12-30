@@ -1,0 +1,987 @@
+[
+ {
+  "name": "row-of-crates",
+  "note": "Boxes in a row, seen from the front and above: the plain case, framed by its vertices.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 50,
+   "aspect": 1.7777777777777777,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    1.5,
+    2.5,
+    11
+   ],
+   "target": [
+    0,
+    0.6,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     1,
+     1,
+     1
+    ],
+    "position": [
+     -3,
+     0.5,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     1.4,
+     1.4,
+     1.4
+    ],
+    "position": [
+     -1.2,
+     0.7,
+     0.3
+    ],
+    "rotation": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     0.8,
+     2,
+     0.8
+    ],
+    "position": [
+     0.8,
+     1,
+     -0.4
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     2,
+     0.6,
+     1.2
+    ],
+    "position": [
+     3,
+     0.3,
+     0.2
+    ],
+    "rotation": [
+     0,
+     -0.3,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "name": "portrait-bench",
+  "note": "A long bench in a portrait view, so the horizontal field of view decides the fit.",
+  "margin": 0.08,
+  "camera": {
+   "fov": 45,
+   "aspect": 0.5625,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    2.5,
+    2.2,
+    7
+   ],
+   "target": [
+    0,
+    0.5,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       5,
+       0.15,
+       1
+      ],
+      "position": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       0.15,
+       0.9,
+       0.9
+      ],
+      "position": [
+       -2.2,
+       0.45,
+       0
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       0.15,
+       0.9,
+       0.9
+      ],
+      "position": [
+       2.2,
+       0.45,
+       0
+      ]
+     }
+    ],
+    "rotation": [
+     0,
+     0.25,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ultrawide-tower",
+  "note": "A tall tower in a very wide view, so the vertical field of view decides the fit.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 30,
+   "aspect": 2.4,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    6,
+    3,
+    9
+   ],
+   "target": [
+    0,
+    4,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "cylinder",
+    "args": [
+     0.5,
+     0.6,
+     8,
+     24
+    ],
+    "position": [
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "cone",
+    "args": [
+     0.9,
+     1.5,
+     24
+    ],
+    "position": [
+     0,
+     8.75,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "sphere",
+    "args": [
+     0.7,
+     24,
+     12
+    ],
+    "position": [
+     1.2,
+     0.7,
+     0.8
+    ]
+   }
+  ]
+ },
+ {
+  "name": "hidden-geometry",
+  "note": "A hidden group far away, a visible mesh under a hidden one, and a hidden mesh in a visible group.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 55,
+   "aspect": 1.3333333333333333,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    4,
+    3,
+    6
+   ],
+   "target": [
+    0,
+    0.5,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "sphere",
+      "args": [
+       0.8,
+       24,
+       12
+      ],
+      "position": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "torus",
+      "args": [
+       0.6,
+       0.2,
+       12,
+       32
+      ],
+      "position": [
+       1.5,
+       0.3,
+       0.5
+      ],
+      "rotation": [
+       1.5707963267948966,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       3,
+       3,
+       3
+      ],
+      "position": [
+       40,
+       0,
+       -30
+      ]
+     }
+    ],
+    "visible": false
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "position": [
+     -6,
+     4,
+     2
+    ],
+    "visible": false,
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "sphere",
+      "args": [
+       1,
+       16,
+       8
+      ],
+      "position": [
+       0,
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       1,
+       1,
+       1
+      ],
+      "position": [
+       -1.5,
+       0.5,
+       0.2
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "cone",
+      "args": [
+       0.5,
+       1.2,
+       16
+      ],
+      "position": [
+       -1.5,
+       6,
+       0.2
+      ],
+      "visible": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "helpers-ignored",
+  "note": "A grid, axes, points, a line and a sprite reach far beyond the meshes, and don't count.",
+  "margin": 0.1,
+  "camera": {
+   "fov": 50,
+   "aspect": 1.7777777777777777,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    3,
+    4,
+    8
+   ],
+   "target": [
+    0,
+    1,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "grid",
+    "args": [
+     40,
+     40
+    ]
+   },
+   {
+    "type": "axes",
+    "args": [
+     15
+    ]
+   },
+   {
+    "type": "points",
+    "positions": [
+     20,
+     5,
+     -10,
+     -25,
+     3,
+     8,
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "type": "line",
+    "positions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -50
+    ]
+   },
+   {
+    "type": "sprite",
+    "position": [
+     -15,
+     6,
+     -5
+    ],
+    "scale": [
+     4,
+     4,
+     1
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "icosahedron",
+    "args": [
+     1,
+     1
+    ],
+    "position": [
+     0.5,
+     1,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "torusKnot",
+    "args": [
+     0.6,
+     0.2,
+     96,
+     12
+    ],
+    "position": [
+     -1.2,
+     1.4,
+     -0.5
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nested-transforms",
+  "note": "Meshes three groups deep, with rotations, non-uniform and negative scales: world matrices matter.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 50,
+   "aspect": 1.5,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    -5,
+    4,
+    7
+   ],
+   "target": [
+    0,
+    1,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "group",
+      "children": [
+       {
+        "type": "mesh",
+        "geometry": "torusKnot",
+        "args": [
+         0.8,
+         0.25,
+         128,
+         16
+        ],
+        "position": [
+         0.4,
+         0.5,
+         0
+        ],
+        "rotation": [
+         0,
+         0,
+         0.6
+        ],
+        "scale": [
+         1,
+         1.4,
+         1
+        ]
+       }
+      ],
+      "position": [
+       1,
+       1,
+       0
+      ],
+      "rotation": [
+       0.3,
+       0,
+       -0.4
+      ],
+      "scale": [
+       -1,
+       1,
+       1
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       1,
+       0.5,
+       2
+      ],
+      "position": [
+       -1.5,
+       0.25,
+       0.5
+      ]
+     }
+    ],
+    "position": [
+     0.5,
+     0,
+     -0.5
+    ],
+    "rotation": [
+     0,
+     0.7,
+     0
+    ],
+    "scale": [
+     1.5,
+     0.75,
+     1.2
+    ]
+   }
+  ]
+ },
+ {
+  "name": "rolled-camera-looking-down",
+  "note": "A camera looking steeply down, rolled about its view direction.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 60,
+   "aspect": 1.6,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    2,
+    9,
+    5
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ],
+   "up": [
+    0.4,
+    1,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "capsule",
+    "args": [
+     0.3,
+     1,
+     8,
+     16
+    ],
+    "position": [
+     -1.5,
+     0.8,
+     0.5
+    ],
+    "rotation": [
+     0,
+     0,
+     1.2
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "cylinder",
+    "args": [
+     0.6,
+     0.6,
+     0.4,
+     32
+    ],
+    "position": [
+     1.2,
+     0.2,
+     -1
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     0.9,
+     0.9,
+     0.9
+    ],
+    "position": [
+     0.3,
+     0.45,
+     1.6
+    ],
+    "rotation": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "sphere",
+    "args": [
+     0.5,
+     24,
+     12
+    ],
+    "position": [
+     -0.4,
+     0.5,
+     -1.8
+    ]
+   }
+  ]
+ },
+ {
+  "name": "zoomed-telephoto",
+  "note": "A narrow field of view with zoom 1.75, which the projection includes.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 20,
+   "aspect": 1.7777777777777777,
+   "zoom": 1.75,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    8,
+    3,
+    10
+   ],
+   "target": [
+    0,
+    1,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "capsule",
+    "args": [
+     0.4,
+     1.2,
+     8,
+     16
+    ],
+    "position": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "cone",
+    "args": [
+     0.6,
+     1.4,
+     20
+    ],
+    "position": [
+     1.2,
+     0.7,
+     -0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0.3
+    ]
+   }
+  ]
+ },
+ {
+  "name": "interleaved-model",
+  "note": "A mesh whose positions are interleaved with its normals, as some loaders store them.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 50,
+   "aspect": 1.7777777777777777,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    0,
+    1.5,
+    6
+   ],
+   "target": [
+    0,
+    1,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "torusKnot",
+    "args": [
+     0.9,
+     0.3,
+     128,
+     16
+    ],
+    "interleaved": true,
+    "position": [
+     0,
+     1.2,
+     0
+    ],
+    "rotation": [
+     0.4,
+     0.2,
+     0
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "plane",
+    "args": [
+     3,
+     3
+    ],
+    "rotation": [
+     -1.5707963267948966,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nothing-visible",
+  "note": "Only hidden meshes and a grid, so nothing is framed and the camera stays as it was.",
+  "margin": 0.05,
+  "camera": {
+   "fov": 50,
+   "aspect": 1.7777777777777777,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    0,
+    2,
+    8
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ]
+  },
+  "objects": [
+   {
+    "type": "grid",
+    "args": [
+     10,
+     10
+    ]
+   },
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "visible": false
+   },
+   {
+    "type": "mesh",
+    "geometry": "sphere",
+    "args": [
+     1,
+     16,
+     8
+    ],
+    "visible": false
+   }
+  ]
+ },
+ {
+  "name": "camera-inside",
+  "note": "The camera starts inside a long box, with no margin: it has to back out, and depth varies widely.",
+  "margin": 0,
+  "camera": {
+   "fov": 70,
+   "aspect": 1.7777777777777777,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    0,
+    0.5,
+    0
+   ],
+   "target": [
+    0,
+    0.5,
+    -1
+   ]
+  },
+  "objects": [
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     4,
+     3,
+     12
+    ],
+    "position": [
+     0,
+     1.5,
+     -2
+    ]
+   },
+   {
+    "type": "mesh",
+    "geometry": "box",
+    "args": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "position": [
+     1,
+     0.25,
+     -6
+    ]
+   }
+  ]
+ },
+ {
+  "name": "far-from-origin",
+  "note": "Objects thousands of units from the origin, and a wide margin.",
+  "margin": 0.15,
+  "camera": {
+   "fov": 40,
+   "aspect": 1.25,
+   "zoom": 1,
+   "near": 0.1,
+   "far": 1000,
+   "position": [
+    1185,
+    -285,
+    2540
+   ],
+   "target": [
+    1200,
+    -300,
+    2500
+   ]
+  },
+  "objects": [
+   {
+    "type": "group",
+    "children": [
+     {
+      "type": "mesh",
+      "geometry": "sphere",
+      "args": [
+       3,
+       32,
+       16
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "box",
+      "args": [
+       2,
+       8,
+       2
+      ],
+      "position": [
+       5,
+       2,
+       -1
+      ]
+     },
+     {
+      "type": "mesh",
+      "geometry": "torus",
+      "args": [
+       2.5,
+       0.5,
+       16,
+       48
+      ],
+      "position": [
+       -4,
+       -1,
+       2
+      ],
+      "rotation": [
+       1.2,
+       0,
+       0
+      ]
+     }
+    ],
+    "position": [
+     1200,
+     -300,
+     2500
+    ]
+   }
+  ]
+ }
+]
